@@ -24,7 +24,7 @@
       <stop offset="100%" stop-color="#b898e8" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8ecae6" stop-opacity="0.13" />
+      <stop offset="0%" stop-color="#8ecae6" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#8ecae6" stop-opacity="0" />
     </radialGradient>
   </defs>
@@ -43,85 +43,31 @@
     .pill-text { font-size: 13px; font-weight: 600; fill: #f2ebf7; }
     .footer { font-size: 12px; fill: #9e90ab; }
 
-    .pill-java  { fill: #462837; stroke: #7d4862; }
-    .pill-spring{ fill: #35294c; stroke: #6a5296; }
-    .pill-debian{ fill: #233c4d; stroke: #477896; }
+    .pill-java   { fill: #462837; stroke: #8f4f6b; } /* приглушений рожевий */
+    .pill-spring { fill: #2c3e35; stroke: #548269; } /* шавлієво-зелений (асоціація зі Spring) */
+    .pill-debian { fill: #3f283f; stroke: #854e7d; } /* ягідно-сливовий (асоціація з Debian) */
+    .pill-git    { fill: #453129; stroke: #946552; } /* теплий теракотовий / мідний (асоціація з Git) */
+    .pill-sql    { fill: #23384a; stroke: #487496; } /* спокійний сталево-блакитний (бази даних) */
+   
+    /* Легкий сніг */
+    .snow {
+      animation-name: snowFall;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+    .s1 { animation-duration: 12s; animation-delay: -2s; }
+    .s2 { animation-duration: 15s; animation-delay: -6s; }
+    .s3 { animation-duration: 18s; animation-delay: -10s; }
+    .s4 { animation-duration: 14s; animation-delay: -4s; }
+    .s5 { animation-duration: 20s; animation-delay: -13s; }
+    .s6 { animation-duration: 16s; animation-delay: -8s; }
 
-    .p-pink   { fill: #f2a9c0; stroke: #f7c8d7; stroke-width: 0.5; }
-    .p-blue   { fill: #9bd0ee; stroke: #c5e5f7; stroke-width: 0.5; }
-    .p-purple { fill: #ccb0f0; stroke: #e3d2f7; stroke-width: 0.5; }
-    .p-white  { fill: #f3eff7; stroke: #ffffff; stroke-width: 0.6; }
-
-    .flow-right-sm { animation: flowRightSm linear infinite; }
-    .flow-right-md { animation: flowRightMd linear infinite; }
-    .flow-right-lg { animation: flowRightLg linear infinite; }
-    .flow-left-sm  { animation: flowLeftSm linear infinite; }
-    .flow-left-md  { animation: flowLeftMd linear infinite; }
-    .flow-left-lg  { animation: flowLeftLg linear infinite; }
-    .drift-diag-md { animation: driftDiagMd linear infinite; }
-    .drift-diag-lg { animation: driftDiagLg linear infinite; }
-
-    @keyframes flowRightSm {
-      0%   { transform: translate(0px, -20px) rotate(0deg) scale(0.75); opacity: 0; }
-      12%  { opacity: 0.75; }
-      35%  { transform: translate(55px, 145px) rotate(95deg) scale(0.75); }
-      70%  { transform: translate(115px, 310px) rotate(210deg) scale(0.75); }
-      90%  { opacity: 0.55; }
-      100% { transform: translate(160px, 505px) rotate(320deg) scale(0.75); opacity: 0; }
-    }
-    @keyframes flowRightMd {
-      0%   { transform: translate(0px, -25px) rotate(-15deg) scale(1.05); opacity: 0; }
-      14%  { opacity: 0.82; }
-      40%  { transform: translate(40px, 160px) rotate(75deg) scale(1.05); }
-      75%  { transform: translate(90px, 340px) rotate(175deg) scale(1.05); }
-      90%  { opacity: 0.6; }
-      100% { transform: translate(125px, 510px) rotate(265deg) scale(1.05); opacity: 0; }
-    }
-    @keyframes flowRightLg {
-      0%   { transform: translate(0px, -30px) rotate(15deg) scale(1.3); opacity: 0; }
-      15%  { opacity: 0.85; }
-      40%  { transform: translate(45px, 170px) rotate(110deg) scale(1.3); }
-      75%  { transform: translate(95px, 345px) rotate(205deg) scale(1.3); }
-      90%  { opacity: 0.65; }
-      100% { transform: translate(130px, 515px) rotate(290deg) scale(1.3); opacity: 0; }
-    }
-    @keyframes flowLeftSm {
-      0%   { transform: translate(0px, -20px) rotate(-10deg) scale(0.7); opacity: 0; }
-      12%  { opacity: 0.75; }
-      35%  { transform: translate(-50px, 150px) rotate(-95deg) scale(0.7); }
-      70%  { transform: translate(-110px, 320px) rotate(-195deg) scale(0.7); }
-      90%  { opacity: 0.5; }
-      100% { transform: translate(-155px, 505px) rotate(-290deg) scale(0.7); opacity: 0; }
-    }
-    @keyframes flowLeftMd {
-      0%   { transform: translate(0px, -25px) rotate(25deg) scale(1.05); opacity: 0; }
-      14%  { opacity: 0.82; }
-      42%  { transform: translate(-42px, 165px) rotate(-75deg) scale(1.05); }
-      76%  { transform: translate(-88px, 340px) rotate(-175deg) scale(1.05); }
-      90%  { opacity: 0.6; }
-      100% { transform: translate(-120px, 510px) rotate(-260deg) scale(1.05); opacity: 0; }
-    }
-    @keyframes flowLeftLg {
-      0%   { transform: translate(0px, -30px) rotate(-25deg) scale(1.25); opacity: 0; }
-      15%  { opacity: 0.85; }
-      42%  { transform: translate(-48px, 175px) rotate(-115deg) scale(1.25); }
-      76%  { transform: translate(-98px, 350px) rotate(-210deg) scale(1.25); }
-      90%  { opacity: 0.62; }
-      100% { transform: translate(-135px, 515px) rotate(-295deg) scale(1.25); opacity: 0; }
-    }
-    @keyframes driftDiagMd {
-      0%   { transform: translate(0px, -25px) rotate(0deg) scale(1.0); opacity: 0; }
-      25%  { transform: translate(32px, 120px) rotate(70deg) scale(1.0); opacity: 0.85; }
-      55%  { transform: translate(-26px, 260px) rotate(150deg) scale(1.0); }
-      82%  { transform: translate(28px, 405px) rotate(230deg) scale(1.0); opacity: 0.65; }
-      100% { transform: translate(-8px, 510px) rotate(310deg) scale(1.0); opacity: 0; }
-    }
-    @keyframes driftDiagLg {
-      0%   { transform: translate(0px, -30px) rotate(-20deg) scale(1.4); opacity: 0; }
-      28%  { transform: translate(-38px, 135px) rotate(-95deg) scale(1.4); opacity: 0.8; }
-      60%  { transform: translate(34px, 285px) rotate(-170deg) scale(1.4); }
-      85%  { transform: translate(-24px, 415px) rotate(-245deg) scale(1.4); opacity: 0.55; }
-      100% { transform: translate(18px, 515px) rotate(-320deg) scale(1.4); opacity: 0; }
+    @keyframes snowFall {
+      0%   { transform: translate(0px, -20px); opacity: 0; }
+      15%  { opacity: 0.7; }
+      50%  { transform: translate(18px, 220px); opacity: 0.6; }
+      85%  { opacity: 0.35; }
+      100% { transform: translate(-10px, 460px); opacity: 0; }
     }
   </style>
 
@@ -132,45 +78,44 @@
     <circle cx="420" cy="190" r="240" fill="url(#glowPurple)" />
     <circle cx="670" cy="360" r="220" fill="url(#glowBlue)" />
 
-    <path class="p-pink flow-right-lg" d="M45 0 C56 -12, 68 5, 45 16 C22 5, 34 -12, 45 0Z" style="animation-duration: 21s; animation-delay: -4s;" />
-    <path class="p-blue flow-left-sm" d="M120 0 C128 -8, 136 4, 120 12 C104 4, 112 -8, 120 0Z" style="animation-duration: 18s; animation-delay: -11s;" />
-    <path class="p-purple drift-diag-md" d="M195 0 C204 -9, 213 5, 195 14 C177 5, 186 -9, 195 0Z" style="animation-duration: 22s; animation-delay: -7s;" />
-    <path class="p-white flow-right-sm" d="M265 0 C273 -8, 281 4, 265 12 C249 4, 257 -8, 265 0Z" style="animation-duration: 25s; animation-delay: -16s;" />
-    <path class="p-pink flow-left-md" d="M345 0 C354 -9, 363 5, 345 14 C327 5, 336 -9, 345 0Z" style="animation-duration: 19s; animation-delay: -2s;" />
-    <path class="p-blue drift-diag-lg" d="M430 0 C441 -12, 453 5, 430 16 C407 5, 419 -12, 430 0Z" style="animation-duration: 24s; animation-delay: -13s;" />
-    <path class="p-white flow-left-sm" d="M505 0 C513 -8, 521 4, 505 12 C489 4, 497 -8, 505 0Z" style="animation-duration: 20s; animation-delay: -9s;" />
-    <path class="p-purple flow-right-md" d="M585 0 C594 -9, 603 5, 585 14 C567 5, 576 -9, 585 0Z" style="animation-duration: 23s; animation-delay: -5s;" />
-    <path class="p-pink flow-right-sm" d="M665 0 C673 -8, 681 4, 665 12 C649 4, 657 -8, 665 0Z" style="animation-duration: 17s; animation-delay: -14s;" />
-    <path class="p-blue flow-left-lg" d="M745 0 C756 -12, 768 5, 745 16 C722 5, 734 -12, 745 0Z" style="animation-duration: 22s; animation-delay: -8s;" />
-    <path class="p-white drift-diag-md" d="M85 0 C93 -8, 101 4, 85 12 C69 4, 77 -8, 85 0Z" style="animation-duration: 26s; animation-delay: -19s;" />
-    <path class="p-purple flow-left-md" d="M395 0 C403 -8, 411 4, 395 12 C379 4, 387 -8, 395 0Z" style="animation-duration: 21s; animation-delay: -12s;" />
-    <path class="p-pink flow-right-sm" d="M545 0 C554 -9, 563 5, 545 14 C527 5, 536 -9, 545 0Z" style="animation-duration: 24s; animation-delay: -6s;" />
-    <path class="p-blue flow-right-lg" d="M705 0 C713 -8, 721 4, 705 12 C689 4, 697 -8, 705 0Z" style="animation-duration: 19s; animation-delay: -15s;" />
+    
+    <circle class="snow s1" cx="70" cy="0" r="2.5" fill="#f3eff7" />
+    <circle class="snow s2" cx="210" cy="0" r="2" fill="#cde8f6" />
+    <circle class="snow s3" cx="350" cy="0" r="3" fill="#f7cad0" />
+    <circle class="snow s4" cx="490" cy="0" r="2.2" fill="#e2d4f0" />
+    <circle class="snow s5" cx="615" cy="0" r="2.8" fill="#ffffff" />
+    <circle class="snow s6" cx="745" cy="0" r="2" fill="#9bd0ee" />
   </g>
 
-  <text x="400" y="72" text-anchor="middle" class="font-main title">✿ Hi, I'm Eva ✿</text>
-  <text x="400" y="102" text-anchor="middle" class="font-main tagline">Personal projects, small utilities, and experiments shared in case someone finds them useful.</text>
+  <text x="400" y="76" text-anchor="middle" class="font-main title">✿ Hi, I'm Eva ✿</text>
+  <text x="400" y="106" text-anchor="middle" class="font-main tagline">Personal projects, small utilities, and experiments shared in case someone finds them useful.</text>
 
-  <line class="divider" x1="120" y1="128" x2="680" y2="128" stroke-width="1" />
+  <line class="divider" x1="120" y1="130" x2="680" y2="130" stroke-width="1" />
 
-  <text x="80" y="168" class="font-main section-title">❀ About me</text>
-  <text x="95" y="200" class="font-main body-text">•  Built projects with <tspan class="bold">Java</tspan> and <tspan class="bold">Spring Boot</tspan>, mostly writing things for myself</text>
-  <text x="110" y="220" class="font-main body-text">and sharing them if others find them useful.</text>
-  <text x="95" y="250" class="font-main body-text">•  Originally from <tspan class="bold">Ukraine</tspan>, currently living in <tspan class="bold">Germany</tspan>.</text>
-  <text x="95" y="278" class="font-main body-text">•  Into <tspan class="bold">music</tspan> and <tspan class="bold">creative work</tspan>.</text>
-  <text x="95" y="306" class="font-main body-text">•  Dream? Same as everyone else — just to be happy.</text>
+  <text x="80" y="170" class="font-main section-title">❀ About me</text>
+  <text x="95" y="202" class="font-main body-text">•  Built projects with <tspan class="bold">Java</tspan> and <tspan class="bold">Spring Boot</tspan>, mostly writing things for myself</text>
+  <text x="110" y="222" class="font-main body-text">and sharing them if others find them useful.</text>
+  <text x="95" y="252" class="font-main body-text">•  Originally from <tspan class="bold">Ukraine</tspan>, currently living in <tspan class="bold">Germany</tspan>.</text>
+  <text x="95" y="280" class="font-main body-text">•  Into <tspan class="bold">music</tspan> and <tspan class="bold">creative work</tspan>.</text>
+  <text x="95" y="308" class="font-main body-text">•  Dream? Same as everyone else — just to be happy.</text>
 
-  <text x="80" y="352" class="font-main section-title">❀ Tech &amp; Tools</text>
+  <text x="80" y="354" class="font-main section-title">❀ Tech &amp; Tools</text>
 
-  <rect class="pill-java" x="95" y="368" width="96" height="32" rx="10" stroke-width="1" />
-  <text x="143" y="389" text-anchor="middle" class="font-main pill-text">Java</text>
+<rect class="pill-java" x="95" y="370" width="96" height="32" rx="10" stroke-width="1" />
+  <text x="143" y="391" text-anchor="middle" class="font-main pill-text">Java</text>
 
-  <rect class="pill-spring" x="205" y="368" width="136" height="32" rx="10" stroke-width="1" />
-  <text x="273" y="389" text-anchor="middle" class="font-main pill-text">Spring Boot</text>
+  <rect class="pill-spring" x="205" y="370" width="136" height="32" rx="10" stroke-width="1" />
+  <text x="273" y="391" text-anchor="middle" class="font-main pill-text">Spring Boot</text>
 
-  <rect class="pill-debian" x="355" y="368" width="108" height="32" rx="10" stroke-width="1" />
-  <text x="409" y="389" text-anchor="middle" class="font-main pill-text">Debian</text>
+  <rect class="pill-debian" x="355" y="370" width="108" height="32" rx="10" stroke-width="1" />
+  <text x="409" y="391" text-anchor="middle" class="font-main pill-text">Debian</text>
 
-  <line class="divider" x1="120" y1="422" x2="680" y2="422" stroke-width="1" />
-  <text x="400" y="444" text-anchor="middle" class="font-main footer">❀ made with curiosity &amp; a lot of prompts ❀</text>
+  <rect class="pill-git" x="477" y="370" width="82" height="32" rx="10" stroke-width="1" />
+  <text x="518" y="391" text-anchor="middle" class="font-main pill-text">Git</text>
+
+  <rect class="pill-sql" x="573" y="370" width="84" height="32" rx="10" stroke-width="1" />
+  <text x="615" y="391" text-anchor="middle" class="font-main pill-text">SQL</text>
+
+  <line class="divider" x1="120" y1="424" x2="680" y2="424" stroke-width="1" />
+  <text x="400" y="446" text-anchor="middle" class="font-main footer">❀ made with curiosity &amp; a lot of prompts ❀</text>
 </svg>
