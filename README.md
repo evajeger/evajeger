@@ -17,7 +17,7 @@
       ╰─────────╯   Uptime: 3d 6h (still awake)
     
     eva@debian:~$ help
-    Usage: click any command below to run it
+    Available commands:
     
       whoami       short bio
       ls skills/   tech stack & tools
