@@ -2,7 +2,7 @@
 
 ```console
 eva@debian:~$ ssh evajeger@github.com
-Connected to github.com.
+Connected to github.com
 Debian GNU/Linux 13 (trixie) tty1
 
 Last login: just now
@@ -11,9 +11,9 @@ eva@debian:~$ neofetch
   ╭─────────╮   evajeger@github
   │  ▄▄▄▄▄  │   ---------------
   │  █▄▄▄   │   OS: Debian 13 (trixie)
-  │  █▄▄▄▄  │   Project: Hovir (active)
+  │  █▄▄▄▄  │   Project: Hovir
   │         │   Coffee: false
-  ╰─────────╯   Uptime: 3d 6h (still awake)
+  ╰─────────╯   Uptime: 3d 6h
 
 eva@debian:~$ hel​p
 Available commands:
