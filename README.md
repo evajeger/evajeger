@@ -26,7 +26,7 @@ Available commands:
   exit         close this session
 
 eva@debian:~$ whoami
-Eva Jäger (evajeger)
+Eva Jäger
 Java developer building personal utilities & experiments
 
 eva@debian:~$ ls skills/
