@@ -1,0 +1,53 @@
+<svg width="800" height="180" viewBox="0 0 800 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 34px;
+      font-weight: 600;
+      fill: #d87093;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      fill: #8c7a84;
+      letter-spacing: 0.5px;
+    }
+    .petal {
+      fill: #f7cad0;
+      opacity: 0.85;
+      animation: fall linear infinite;
+    }
+    .petal2 {
+      fill: #fde2e4;
+      opacity: 0.75;
+      animation: fall2 linear infinite;
+    }
+    @keyframes fall {
+      0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.7; }
+      100% { transform: translate(40px, 200px) rotate(220deg); opacity: 0; }
+    }
+    @keyframes fall2 {
+      0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.8; }
+      80% { opacity: 0.6; }
+      100% { transform: translate(-35px, 200px) rotate(-190deg); opacity: 0; }
+    }
+  </style>
+
+  
+  <rect x="10" y="10" width="780" height="160" rx="18" fill="#fff9fa" stroke="#f2d7dc" stroke-width="1.5" />
+
+  
+  <path class="petal" d="M80 0 C90 -10, 100 5, 80 14 C60 5, 70 -10, 80 0Z" style="animation-duration: 7s; animation-delay: 0s;" />
+  <path class="petal2" d="M190 0 C198 -8, 206 4, 190 12 C174 4, 182 -8, 190 0Z" style="animation-duration: 9s; animation-delay: 1.5s;" />
+  <path class="petal" d="M310 0 C318 -8, 326 4, 310 12 C294 4, 302 -8, 310 0Z" style="animation-duration: 8s; animation-delay: 3s;" />
+  <path class="petal2" d="M510 0 C520 -10, 530 5, 510 14 C490 5, 500 -10, 510 0Z" style="animation-duration: 7.5s; animation-delay: 0.8s;" />
+  <path class="petal" d="M640 0 C648 -8, 656 4, 640 12 C624 4, 632 -8, 640 0Z" style="animation-duration: 10s; animation-delay: 2.2s;" />
+  <path class="petal2" d="M720 0 C730 -10, 740 5, 720 14 C700 5, 710 -10, 720 0Z" style="animation-duration: 8.5s; animation-delay: 4s;" />
+
+  
+  <text x="400" y="88" text-anchor="middle" class="title">✿ Hi, I'm Eva ✿</text>
+  <text x="400" y="122" text-anchor="middle" class="subtitle">Java Developer  ⋅  AI-Assisted Projects</text>
+</svg>
