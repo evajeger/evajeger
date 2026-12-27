@@ -13,7 +13,7 @@ eva@debian:~$ neofetch
   │  █▄▄▄   │   OS: Debian 13 (trixie)
   │  █▄▄▄▄  │   Project: Hovir
   │         │   Coffee: false
-  ╰─────────╯   Uptime: 3d 6h
+  ╰─────────╯   Kernel: Coding (~10y)
 
 eva@debian:~$ hel​p
 Available commands:
