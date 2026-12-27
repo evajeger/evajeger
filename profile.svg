@@ -4,19 +4,6 @@
       <rect x="10" y="10" width="780" height="450" rx="22" />
     </clipPath>
 
-    
-    <linearGradient id="bgLight" x1="0" y1="0" x2="800" y2="470" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fff8fa" />
-      <stop offset="50%" stop-color="#fdf9ff" />
-      <stop offset="100%" stop-color="#f7fbff" />
-    </linearGradient>
-    <linearGradient id="titleLight" x1="230" y1="0" x2="570" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#d87093" />
-      <stop offset="50%" stop-color="#9e74b8" />
-      <stop offset="100%" stop-color="#5d9ec4" />
-    </linearGradient>
-
-    
     <linearGradient id="bgDark" x1="0" y1="0" x2="800" y2="470" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#191520" />
       <stop offset="55%" stop-color="#1d1826" />
@@ -28,7 +15,6 @@
       <stop offset="100%" stop-color="#9fd4f2" />
     </linearGradient>
 
-    
     <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#f2a9c0" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#f2a9c0" stop-opacity="0" />
@@ -47,62 +33,25 @@
     .font-main {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     }
+    .card-bg { fill: url(#bgDark); stroke: #4c3f63; }
+    .divider { stroke: #3d3350; }
+    .title { font-size: 36px; font-weight: 700; fill: url(#titleDark); }
+    .tagline { font-size: 14px; font-style: italic; fill: #b4a7be; }
+    .section-title { font-size: 18px; font-weight: 600; fill: #dfb2d4; }
+    .body-text { font-size: 14.5px; fill: #dcd3e3; }
+    .bold { font-weight: 600; fill: #f6effa; }
+    .pill-text { font-size: 13px; font-weight: 600; fill: #f2ebf7; }
+    .footer { font-size: 12px; fill: #9e90ab; }
 
-    /* Базові (світлі) кольори */
-    .card-bg { fill: url(#bgLight); stroke: #eadbe6; }
-    .dark-glow { opacity: 0; }
-    .divider { stroke: #eadbe6; }
-    .title { font-size: 36px; font-weight: 700; fill: url(#titleLight); }
-    .tagline { font-size: 14px; font-style: italic; fill: #847686; }
-    .section-title { font-size: 18px; font-weight: 600; fill: #9b6b8f; }
-    .body-text { font-size: 14.5px; fill: #5c505e; }
-    .bold { font-weight: 600; fill: #473b49; }
-    .pill-text { font-size: 13px; font-weight: 600; fill: #5b4d5f; }
-    .footer { font-size: 12px; fill: #9e8fa1; }
+    .pill-java  { fill: #462837; stroke: #7d4862; }
+    .pill-spring{ fill: #35294c; stroke: #6a5296; }
+    .pill-debian{ fill: #233c4d; stroke: #477896; }
 
-    .pill-java  { fill: #fae1e6; stroke: #f2c6cf; }
-    .pill-spring{ fill: #e6def5; stroke: #d5c7ed; }
-    .pill-debian{ fill: #d9eef8; stroke: #c0e1f2; }
+    .p-pink   { fill: #f2a9c0; stroke: #f7c8d7; stroke-width: 0.5; }
+    .p-blue   { fill: #9bd0ee; stroke: #c5e5f7; stroke-width: 0.5; }
+    .p-purple { fill: #ccb0f0; stroke: #e3d2f7; stroke-width: 0.5; }
+    .p-white  { fill: #f3eff7; stroke: #ffffff; stroke-width: 0.6; }
 
-    .p-pink   { fill: #f7cad0; stroke: #eab4be; stroke-width: 0.6; }
-    .p-blue   { fill: #cde8f6; stroke: #afd4ea; stroke-width: 0.6; }
-    .p-purple { fill: #e2d4f0; stroke: #cbb6e3; stroke-width: 0.6; }
-    .p-white  { fill: #ffffff; stroke: #e5d8e8; stroke-width: 0.9; }
-
-    /* Темна тема з м'яким підсвічуванням */
-    @media (prefers-color-scheme: dark) {
-      .card-bg {
-        fill: url(#bgDark);
-        stroke: #4c3f63;
-        filter: drop-shadow(0 0 8px rgba(190, 155, 240, 0.14));
-      }
-      .dark-glow { opacity: 1; }
-      .divider { stroke: #3d3350; }
-      .title {
-        fill: url(#titleDark);
-        filter: drop-shadow(0 0 10px rgba(215, 175, 240, 0.35));
-      }
-      .tagline { fill: #b4a7be; }
-      .section-title {
-        fill: #dfb2d4;
-        filter: drop-shadow(0 0 6px rgba(223, 178, 212, 0.2));
-      }
-      .body-text { fill: #dcd3e3; }
-      .bold { fill: #f6effa; }
-      .pill-text { fill: #f2ebf7; }
-      .footer { fill: #9e90ab; }
-
-      .pill-java  { fill: #462837; stroke: #7d4862; filter: drop-shadow(0 0 6px rgba(242, 169, 192, 0.18)); }
-      .pill-spring{ fill: #35294c; stroke: #6a5296; filter: drop-shadow(0 0 6px rgba(204, 176, 240, 0.18)); }
-      .pill-debian{ fill: #233c4d; stroke: #477896; filter: drop-shadow(0 0 6px rgba(155, 208, 238, 0.18)); }
-
-      .p-pink   { fill: #f2a9c0; stroke: #f7c8d7; stroke-width: 0.5; filter: drop-shadow(0 0 5px rgba(242, 169, 192, 0.45)); }
-      .p-blue   { fill: #9bd0ee; stroke: #c5e5f7; stroke-width: 0.5; filter: drop-shadow(0 0 5px rgba(155, 208, 238, 0.45)); }
-      .p-purple { fill: #ccb0f0; stroke: #e3d2f7; stroke-width: 0.5; filter: drop-shadow(0 0 5px rgba(204, 176, 240, 0.45)); }
-      .p-white  { fill: #f3eff7; stroke: #ffffff; stroke-width: 0.6; filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4)); }
-    }
-
-    /* Різні напрямки та масштаби пелюсток */
     .flow-right-sm { animation: flowRightSm linear infinite; }
     .flow-right-md { animation: flowRightMd linear infinite; }
     .flow-right-lg { animation: flowRightLg linear infinite; }
@@ -120,7 +69,6 @@
       90%  { opacity: 0.55; }
       100% { transform: translate(160px, 505px) rotate(320deg) scale(0.75); opacity: 0; }
     }
-
     @keyframes flowRightMd {
       0%   { transform: translate(0px, -25px) rotate(-15deg) scale(1.05); opacity: 0; }
       14%  { opacity: 0.82; }
@@ -129,7 +77,6 @@
       90%  { opacity: 0.6; }
       100% { transform: translate(125px, 510px) rotate(265deg) scale(1.05); opacity: 0; }
     }
-
     @keyframes flowRightLg {
       0%   { transform: translate(0px, -30px) rotate(15deg) scale(1.3); opacity: 0; }
       15%  { opacity: 0.85; }
@@ -138,7 +85,6 @@
       90%  { opacity: 0.65; }
       100% { transform: translate(130px, 515px) rotate(290deg) scale(1.3); opacity: 0; }
     }
-
     @keyframes flowLeftSm {
       0%   { transform: translate(0px, -20px) rotate(-10deg) scale(0.7); opacity: 0; }
       12%  { opacity: 0.75; }
@@ -147,7 +93,6 @@
       90%  { opacity: 0.5; }
       100% { transform: translate(-155px, 505px) rotate(-290deg) scale(0.7); opacity: 0; }
     }
-
     @keyframes flowLeftMd {
       0%   { transform: translate(0px, -25px) rotate(25deg) scale(1.05); opacity: 0; }
       14%  { opacity: 0.82; }
@@ -156,7 +101,6 @@
       90%  { opacity: 0.6; }
       100% { transform: translate(-120px, 510px) rotate(-260deg) scale(1.05); opacity: 0; }
     }
-
     @keyframes flowLeftLg {
       0%   { transform: translate(0px, -30px) rotate(-25deg) scale(1.25); opacity: 0; }
       15%  { opacity: 0.85; }
@@ -165,7 +109,6 @@
       90%  { opacity: 0.62; }
       100% { transform: translate(-135px, 515px) rotate(-295deg) scale(1.25); opacity: 0; }
     }
-
     @keyframes driftDiagMd {
       0%   { transform: translate(0px, -25px) rotate(0deg) scale(1.0); opacity: 0; }
       25%  { transform: translate(32px, 120px) rotate(70deg) scale(1.0); opacity: 0.85; }
@@ -173,7 +116,6 @@
       82%  { transform: translate(28px, 405px) rotate(230deg) scale(1.0); opacity: 0.65; }
       100% { transform: translate(-8px, 510px) rotate(310deg) scale(1.0); opacity: 0; }
     }
-
     @keyframes driftDiagLg {
       0%   { transform: translate(0px, -30px) rotate(-20deg) scale(1.4); opacity: 0; }
       28%  { transform: translate(-38px, 135px) rotate(-95deg) scale(1.4); opacity: 0.8; }
@@ -183,16 +125,12 @@
     }
   </style>
 
-  
   <rect class="card-bg" x="10" y="10" width="780" height="450" rx="22" stroke-width="1.5" />
 
-  
   <g clip-path="url(#cardClip)">
-    <g class="dark-glow">
-      <circle cx="170" cy="95" r="220" fill="url(#glowPink)" />
-      <circle cx="420" cy="190" r="240" fill="url(#glowPurple)" />
-      <circle cx="670" cy="360" r="220" fill="url(#glowBlue)" />
-    </g>
+    <circle cx="170" cy="95" r="220" fill="url(#glowPink)" />
+    <circle cx="420" cy="190" r="240" fill="url(#glowPurple)" />
+    <circle cx="670" cy="360" r="220" fill="url(#glowBlue)" />
 
     <path class="p-pink flow-right-lg" d="M45 0 C56 -12, 68 5, 45 16 C22 5, 34 -12, 45 0Z" style="animation-duration: 21s; animation-delay: -4s;" />
     <path class="p-blue flow-left-sm" d="M120 0 C128 -8, 136 4, 120 12 C104 4, 112 -8, 120 0Z" style="animation-duration: 18s; animation-delay: -11s;" />
@@ -210,38 +148,29 @@
     <path class="p-blue flow-right-lg" d="M705 0 C713 -8, 721 4, 705 12 C689 4, 697 -8, 705 0Z" style="animation-duration: 19s; animation-delay: -15s;" />
   </g>
 
-  
   <text x="400" y="72" text-anchor="middle" class="font-main title">✿ Hi, I'm Eva ✿</text>
   <text x="400" y="102" text-anchor="middle" class="font-main tagline">Personal projects, small utilities, and experiments shared in case someone finds them useful.</text>
 
-  
   <line class="divider" x1="120" y1="128" x2="680" y2="128" stroke-width="1" />
 
-  
   <text x="80" y="168" class="font-main section-title">❀ About me</text>
-
   <text x="95" y="200" class="font-main body-text">•  Built projects with <tspan class="bold">Java</tspan> and <tspan class="bold">Spring Boot</tspan>, mostly writing things for myself</text>
   <text x="110" y="220" class="font-main body-text">and sharing them if others find them useful.</text>
   <text x="95" y="250" class="font-main body-text">•  Originally from <tspan class="bold">Ukraine</tspan>, currently living in <tspan class="bold">Germany</tspan>.</text>
   <text x="95" y="278" class="font-main body-text">•  Into <tspan class="bold">music</tspan> and <tspan class="bold">creative work</tspan>.</text>
   <text x="95" y="306" class="font-main body-text">•  Dream? Same as everyone else — just to be happy.</text>
 
-  
   <text x="80" y="352" class="font-main section-title">❀ Tech &amp; Tools</text>
 
-  
   <rect class="pill-java" x="95" y="368" width="96" height="32" rx="10" stroke-width="1" />
   <text x="143" y="389" text-anchor="middle" class="font-main pill-text">Java</text>
 
-  
   <rect class="pill-spring" x="205" y="368" width="136" height="32" rx="10" stroke-width="1" />
   <text x="273" y="389" text-anchor="middle" class="font-main pill-text">Spring Boot</text>
 
-  
   <rect class="pill-debian" x="355" y="368" width="108" height="32" rx="10" stroke-width="1" />
   <text x="409" y="389" text-anchor="middle" class="font-main pill-text">Debian</text>
 
-  
   <line class="divider" x1="120" y1="422" x2="680" y2="422" stroke-width="1" />
   <text x="400" y="444" text-anchor="middle" class="font-main footer">❀ made with curiosity &amp; a lot of prompts ❀</text>
 </svg>
