@@ -178,4 +178,70 @@
       0%   { transform: translate(0px, -30px) rotate(-20deg) scale(1.4); opacity: 0; }
       28%  { transform: translate(-38px, 135px) rotate(-95deg) scale(1.4); opacity: 0.8; }
       60%  { transform: translate(34px, 285px) rotate(-170deg) scale(1.4); }
-      85%  { transform: translate(-24px, 415px) rotate(-245deg) scale(1.4); opacity: 
+      85%  { transform: translate(-24px, 415px) rotate(-245deg) scale(1.4); opacity: 0.55; }
+      100% { transform: translate(18px, 515px) rotate(-320deg) scale(1.4); opacity: 0; }
+    }
+  </style>
+
+  
+  <rect class="card-bg" x="10" y="10" width="780" height="450" rx="22" stroke-width="1.5" />
+
+  
+  <g clip-path="url(#cardClip)">
+    <g class="dark-glow">
+      <circle cx="170" cy="95" r="220" fill="url(#glowPink)" />
+      <circle cx="420" cy="190" r="240" fill="url(#glowPurple)" />
+      <circle cx="670" cy="360" r="220" fill="url(#glowBlue)" />
+    </g>
+
+    <path class="p-pink flow-right-lg" d="M45 0 C56 -12, 68 5, 45 16 C22 5, 34 -12, 45 0Z" style="animation-duration: 21s; animation-delay: -4s;" />
+    <path class="p-blue flow-left-sm" d="M120 0 C128 -8, 136 4, 120 12 C104 4, 112 -8, 120 0Z" style="animation-duration: 18s; animation-delay: -11s;" />
+    <path class="p-purple drift-diag-md" d="M195 0 C204 -9, 213 5, 195 14 C177 5, 186 -9, 195 0Z" style="animation-duration: 22s; animation-delay: -7s;" />
+    <path class="p-white flow-right-sm" d="M265 0 C273 -8, 281 4, 265 12 C249 4, 257 -8, 265 0Z" style="animation-duration: 25s; animation-delay: -16s;" />
+    <path class="p-pink flow-left-md" d="M345 0 C354 -9, 363 5, 345 14 C327 5, 336 -9, 345 0Z" style="animation-duration: 19s; animation-delay: -2s;" />
+    <path class="p-blue drift-diag-lg" d="M430 0 C441 -12, 453 5, 430 16 C407 5, 419 -12, 430 0Z" style="animation-duration: 24s; animation-delay: -13s;" />
+    <path class="p-white flow-left-sm" d="M505 0 C513 -8, 521 4, 505 12 C489 4, 497 -8, 505 0Z" style="animation-duration: 20s; animation-delay: -9s;" />
+    <path class="p-purple flow-right-md" d="M585 0 C594 -9, 603 5, 585 14 C567 5, 576 -9, 585 0Z" style="animation-duration: 23s; animation-delay: -5s;" />
+    <path class="p-pink flow-right-sm" d="M665 0 C673 -8, 681 4, 665 12 C649 4, 657 -8, 665 0Z" style="animation-duration: 17s; animation-delay: -14s;" />
+    <path class="p-blue flow-left-lg" d="M745 0 C756 -12, 768 5, 745 16 C722 5, 734 -12, 745 0Z" style="animation-duration: 22s; animation-delay: -8s;" />
+    <path class="p-white drift-diag-md" d="M85 0 C93 -8, 101 4, 85 12 C69 4, 77 -8, 85 0Z" style="animation-duration: 26s; animation-delay: -19s;" />
+    <path class="p-purple flow-left-md" d="M395 0 C403 -8, 411 4, 395 12 C379 4, 387 -8, 395 0Z" style="animation-duration: 21s; animation-delay: -12s;" />
+    <path class="p-pink flow-right-sm" d="M545 0 C554 -9, 563 5, 545 14 C527 5, 536 -9, 545 0Z" style="animation-duration: 24s; animation-delay: -6s;" />
+    <path class="p-blue flow-right-lg" d="M705 0 C713 -8, 721 4, 705 12 C689 4, 697 -8, 705 0Z" style="animation-duration: 19s; animation-delay: -15s;" />
+  </g>
+
+  
+  <text x="400" y="72" text-anchor="middle" class="font-main title">✿ Hi, I'm Eva ✿</text>
+  <text x="400" y="102" text-anchor="middle" class="font-main tagline">Personal projects, small utilities, and experiments shared in case someone finds them useful.</text>
+
+  
+  <line class="divider" x1="120" y1="128" x2="680" y2="128" stroke-width="1" />
+
+  
+  <text x="80" y="168" class="font-main section-title">❀ About me</text>
+
+  <text x="95" y="200" class="font-main body-text">•  Built projects with <tspan class="bold">Java</tspan> and <tspan class="bold">Spring Boot</tspan>, mostly writing things for myself</text>
+  <text x="110" y="220" class="font-main body-text">and sharing them if others find them useful.</text>
+  <text x="95" y="250" class="font-main body-text">•  Originally from <tspan class="bold">Ukraine</tspan>, currently living in <tspan class="bold">Germany</tspan>.</text>
+  <text x="95" y="278" class="font-main body-text">•  Into <tspan class="bold">music</tspan> and <tspan class="bold">creative work</tspan>.</text>
+  <text x="95" y="306" class="font-main body-text">•  Dream? Same as everyone else — just to be happy.</text>
+
+  
+  <text x="80" y="352" class="font-main section-title">❀ Tech &amp; Tools</text>
+
+  
+  <rect class="pill-java" x="95" y="368" width="96" height="32" rx="10" stroke-width="1" />
+  <text x="143" y="389" text-anchor="middle" class="font-main pill-text">Java</text>
+
+  
+  <rect class="pill-spring" x="205" y="368" width="136" height="32" rx="10" stroke-width="1" />
+  <text x="273" y="389" text-anchor="middle" class="font-main pill-text">Spring Boot</text>
+
+  
+  <rect class="pill-debian" x="355" y="368" width="108" height="32" rx="10" stroke-width="1" />
+  <text x="409" y="389" text-anchor="middle" class="font-main pill-text">Debian</text>
+
+  
+  <line class="divider" x1="120" y1="422" x2="680" y2="422" stroke-width="1" />
+  <text x="400" y="444" text-anchor="middle" class="font-main footer">❀ made with curiosity &amp; a lot of prompts ❀</text>
+</svg>
