@@ -1,53 +1,150 @@
-<svg width="800" height="180" viewBox="0 0 800 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="800" height="470" viewBox="0 0 800 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="10" y="10" width="780" height="450" rx="22" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff8fa" />
+      <stop offset="50%" stop-color="#fdf9ff" />
+      <stop offset="100%" stop-color="#f7fbff" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="250" y1="0" x2="550" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d87093" />
+      <stop offset="50%" stop-color="#a67fb8" />
+      <stop offset="100%" stop-color="#6fa8c9" />
+    </linearGradient>
+  </defs>
+
   <style>
+    .font-main {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
     .title {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 34px;
+      font-size: 36px;
+      font-weight: 700;
+      fill: url(#titleGrad);
+    }
+    .tagline {
+      font-size: 14px;
+      font-style: italic;
+      fill: #847686;
+    }
+    .section-title {
+      font-size: 18px;
       font-weight: 600;
-      fill: #d87093;
+      fill: #9b6b8f;
     }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 15px;
-      fill: #8c7a84;
-      letter-spacing: 0.5px;
+    .body-text {
+      font-size: 14.5px;
+      fill: #5c505e;
     }
-    .petal {
-      fill: #f7cad0;
-      opacity: 0.85;
-      animation: fall linear infinite;
+    .bold {
+      font-weight: 600;
+      fill: #473b49;
     }
-    .petal2 {
-      fill: #fde2e4;
-      opacity: 0.75;
-      animation: fall2 linear infinite;
+    .pill-text {
+      font-size: 13px;
+      font-weight: 600;
+      fill: #5b4d5f;
     }
-    @keyframes fall {
-      0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
-      15% { opacity: 0.9; }
-      85% { opacity: 0.7; }
-      100% { transform: translate(40px, 200px) rotate(220deg); opacity: 0; }
+    .footer {
+      font-size: 12px;
+      fill: #9e8fa1;
     }
-    @keyframes fall2 {
-      0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
-      20% { opacity: 0.8; }
-      80% { opacity: 0.6; }
-      100% { transform: translate(-35px, 200px) rotate(-190deg); opacity: 0; }
+
+    /* Плавне падіння з погойдуванням */
+    .drift-a { animation: driftA linear infinite; }
+    .drift-b { animation: driftB linear infinite; }
+    .drift-c { animation: driftC linear infinite; }
+
+    @keyframes driftA {
+      0%   { transform: translate(0px, -25px) rotate(0deg); opacity: 0; }
+      10%  { opacity: 0.85; }
+      25%  { transform: translate(22px, 110px) rotate(65deg); }
+      50%  { transform: translate(-18px, 240px) rotate(140deg); }
+      75%  { transform: translate(26px, 370px) rotate(220deg); }
+      90%  { opacity: 0.7; }
+      100% { transform: translate(-10px, 500px) rotate(300deg); opacity: 0; }
+    }
+
+    @keyframes driftB {
+      0%   { transform: translate(0px, -25px) rotate(20deg); opacity: 0; }
+      12%  { opacity: 0.8; }
+      28%  { transform: translate(-25px, 120px) rotate(-55deg); }
+      55%  { transform: translate(20px, 255px) rotate(-130deg); }
+      80%  { transform: translate(-22px, 385px) rotate(-205deg); }
+      90%  { opacity: 0.65; }
+      100% { transform: translate(12px, 500px) rotate(-270deg); opacity: 0; }
+    }
+
+    @keyframes driftC {
+      0%   { transform: translate(0px, -25px) rotate(-15deg); opacity: 0; }
+      15%  { opacity: 0.85; }
+      30%  { transform: translate(16px, 130px) rotate(45deg); }
+      60%  { transform: translate(-24px, 270px) rotate(120deg); }
+      82%  { transform: translate(14px, 390px) rotate(185deg); }
+      92%  { opacity: 0.6; }
+      100% { transform: translate(-16px, 500px) rotate(250deg); opacity: 0; }
     }
   </style>
 
   
-  <rect x="10" y="10" width="780" height="160" rx="18" fill="#fff9fa" stroke="#f2d7dc" stroke-width="1.5" />
+  <rect x="10" y="10" width="780" height="450" rx="22" fill="url(#bgGrad)" stroke="#eadbe6" stroke-width="1.5" />
 
   
-  <path class="petal" d="M80 0 C90 -10, 100 5, 80 14 C60 5, 70 -10, 80 0Z" style="animation-duration: 7s; animation-delay: 0s;" />
-  <path class="petal2" d="M190 0 C198 -8, 206 4, 190 12 C174 4, 182 -8, 190 0Z" style="animation-duration: 9s; animation-delay: 1.5s;" />
-  <path class="petal" d="M310 0 C318 -8, 326 4, 310 12 C294 4, 302 -8, 310 0Z" style="animation-duration: 8s; animation-delay: 3s;" />
-  <path class="petal2" d="M510 0 C520 -10, 530 5, 510 14 C490 5, 500 -10, 510 0Z" style="animation-duration: 7.5s; animation-delay: 0.8s;" />
-  <path class="petal" d="M640 0 C648 -8, 656 4, 640 12 C624 4, 632 -8, 640 0Z" style="animation-duration: 10s; animation-delay: 2.2s;" />
-  <path class="petal2" d="M720 0 C730 -10, 740 5, 720 14 C700 5, 710 -10, 720 0Z" style="animation-duration: 8.5s; animation-delay: 4s;" />
+  <g clip-path="url(#cardClip)">
+    
+    <path class="drift-a" fill="#f7cad0" d="M65 0 C74 -9, 83 4, 65 13 C47 4, 56 -9, 65 0Z" style="animation-duration: 16s; animation-delay: 0s;" />
+    <path class="drift-b" fill="#f4b6c2" d="M340 0 C348 -8, 356 4, 340 12 C324 4, 332 -8, 340 0Z" style="animation-duration: 21s; animation-delay: -7s;" />
+    <path class="drift-c" fill="#fad2e1" d="M680 0 C689 -9, 698 5, 680 14 C662 5, 671 -9, 680 0Z" style="animation-duration: 18s; animation-delay: -4s;" />
+
+    
+    <path class="drift-b" fill="#bee1e6" d="M150 0 C158 -8, 166 4, 150 12 C134 4, 142 -8, 150 0Z" style="animation-duration: 19s; animation-delay: -3s;" />
+    <path class="drift-a" fill="#cde8f6" d="M470 0 C479 -9, 488 4, 470 13 C452 4, 461 -9, 470 0Z" style="animation-duration: 22s; animation-delay: -11s;" />
+    <path class="drift-c" fill="#d0e8ff" d="M745 0 C753 -8, 761 4, 745 12 C729 4, 737 -8, 745 0Z" style="animation-duration: 17s; animation-delay: -9s;" />
+
+    
+    <path class="drift-c" fill="#e2d4f0" d="M240 0 C249 -9, 258 5, 240 14 C222 5, 231 -9, 240 0Z" style="animation-duration: 20s; animation-delay: -5s;" />
+    <path class="drift-a" fill="#d8c3eb" d="M585 0 C593 -8, 601 4, 585 12 C569 4, 577 -8, 585 0Z" style="animation-duration: 18s; animation-delay: -13s;" />
+
+    
+    <path class="drift-a" fill="#ffffff" stroke="#e9dfea" stroke-width="0.8" d="M110 0 C118 -8, 126 4, 110 12 C94 4, 102 -8, 110 0Z" style="animation-duration: 23s; animation-delay: -2s;" />
+    <path class="drift-b" fill="#ffffff" stroke="#e0ebf2" stroke-width="0.8" d="M410 0 C419 -9, 428 4, 410 13 C392 4, 401 -9, 410 0Z" style="animation-duration: 19s; animation-delay: -14s;" />
+    <path class="drift-c" fill="#ffffff" stroke="#f0dce4" stroke-width="0.8" d="M625 0 C633 -8, 641 4, 625 12 C609 4, 617 -8, 625 0Z" style="animation-duration: 20s; animation-delay: -8s;" />
+  </g>
 
   
-  <text x="400" y="88" text-anchor="middle" class="title">✿ Hi, I'm Eva ✿</text>
-  <text x="400" y="122" text-anchor="middle" class="subtitle">Java Developer  ⋅  AI-Assisted Projects</text>
+  <text x="400" y="72" text-anchor="middle" class="font-main title">✿ Hi, I'm Eva ✿</text>
+  <text x="400" y="102" text-anchor="middle" class="font-main tagline">Personal projects, small utilities, and experiments shared in case someone finds them useful.</text>
+
+  
+  <line x1="120" y1="128" x2="680" y2="128" stroke="#eadbe6" stroke-width="1" />
+
+  
+  <text x="80" y="168" class="font-main section-title">❀ About me</text>
+
+  <text x="95" y="200" class="font-main body-text">•  Built projects with <tspan class="bold">Java</tspan> and <tspan class="bold">Spring Boot</tspan>, mostly writing things for myself</text>
+  <text x="110" y="220" class="font-main body-text">and sharing them if others find them useful.</text>
+  <text x="95" y="250" class="font-main body-text">•  Originally from <tspan class="bold">Ukraine</tspan>, currently living in <tspan class="bold">Germany</tspan>.</text>
+  <text x="95" y="278" class="font-main body-text">•  Into <tspan class="bold">music</tspan> and <tspan class="bold">creative work</tspan>.</text>
+  <text x="95" y="306" class="font-main body-text">•  Dream? Same as everyone else — just to be happy.</text>
+
+  
+  <text x="80" y="352" class="font-main section-title">❀ Tech &amp; Tools</text>
+
+  
+  <rect x="95" y="368" width="96" height="32" rx="10" fill="#fae1e6" stroke="#f2c6cf" stroke-width="1" />
+  <text x="143" y="389" text-anchor="middle" class="font-main pill-text">Java</text>
+
+  
+  <rect x="205" y="368" width="136" height="32" rx="10" fill="#e6def5" stroke="#d5c7ed" stroke-width="1" />
+  <text x="273" y="389" text-anchor="middle" class="font-main pill-text">Spring Boot</text>
+
+  
+  <rect x="355" y="368" width="108" height="32" rx="10" fill="#d9eef8" stroke="#c0e1f2" stroke-width="1" />
+  <text x="409" y="389" text-anchor="middle" class="font-main pill-text">Debian</text>
+
+  
+  <line x1="120" y1="422" x2="680" y2="422" stroke="#eadbe6" stroke-width="1" />
+  <text x="400" y="444" text-anchor="middle" class="font-main footer">❀ made with curiosity &amp; a lot of prompts ❀</text>
 </svg>
