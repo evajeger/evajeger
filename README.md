@@ -37,7 +37,7 @@ drwxr-xr-x  git/
 drwxr-xr-x  sql/
 
 eva@debian:~$ cat origin
-Ukraine -> Germany
+origin: Ukraine | current: Germany
 
 eva@debian:~$ ./likes.sh
 [ok] music
